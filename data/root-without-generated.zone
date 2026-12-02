@@ -1395,6 +1395,7 @@ axa.			172800	IN	NS	ns1.dns.nic.axa.
 axa.			172800	IN	NS	ns2.dns.nic.axa.
 axa.			172800	IN	NS	ns3.dns.nic.axa.
 axa.			86400	IN	DS	5080 8 2 4D57320629FFDD40E328D66E6B2C7EBCA3945CE8D09A78E6E336DDDB6EAD6711
+axa.			86400	IN	DS	47073 13 2 F1B208C170BDE27898DEBE0C5F8822EDC485D66CB75B8DA37B0CA473027C2986
 a.nic.axa.		172800	IN	A	37.209.192.9
 a.nic.axa.		172800	IN	AAAA	2001:dcd:1:0:0:0:0:9
 b.nic.axa.		172800	IN	A	37.209.194.9
@@ -2488,6 +2489,7 @@ bridgestone.		172800	IN	NS	b.gmoregistry.net.
 bridgestone.		172800	IN	NS	k.gmoregistry.net.
 bridgestone.		172800	IN	NS	l.gmoregistry.net.
 bridgestone.		86400	IN	DS	8575 8 2 AA4B874CF014A4DF2E7DC9E5A6B8B3EFA5DC966A834F4802BEB19B5CD7442403
+bridgestone.		86400	IN	DS	39314 8 2 0C78597C9A1ABD1554FC97F1627F160D1E9E8B885CCA888B802F7982A5B0F4B8
 broadway.		172800	IN	NS	dns1.nic.broadway.
 broadway.		172800	IN	NS	dns2.nic.broadway.
 broadway.		172800	IN	NS	dns3.nic.broadway.
@@ -2537,6 +2539,7 @@ brother.		172800	IN	NS	b.gmoregistry.net.
 brother.		172800	IN	NS	k.gmoregistry.net.
 brother.		172800	IN	NS	l.gmoregistry.net.
 brother.		86400	IN	DS	6875 8 2 8955E563809E8DFE8F6B18FB0B23AD043DC6957E2AAC1A5F2C8B4CA3244270EB
+brother.		86400	IN	DS	14344 8 2 31CBE6308E2E52339C7AB40C37804F6D3C4A1B86F653815981D85F0D032F9A5F
 brussels.		172800	IN	NS	a.nsset.brussels.
 brussels.		172800	IN	NS	b.nsset.brussels.
 brussels.		172800	IN	NS	c.nsset.brussels.
@@ -5575,6 +5578,7 @@ epson.			172800	IN	NS	a.gmoregistry.net.
 epson.			172800	IN	NS	b.gmoregistry.net.
 epson.			172800	IN	NS	k.gmoregistry.net.
 epson.			172800	IN	NS	l.gmoregistry.net.
+epson.			86400	IN	DS	18584 8 2 C1CB240D872F5F5D5B95C6C50B6DF831554CBDF7E3C43DD6AB1E4763D9D41EE0
 epson.			86400	IN	DS	61387 8 2 9183DE01E842231D1F1F951DE9B25C160DFDDBAB7411AADFC6FA69764B7D44E2
 equipment.		172800	IN	NS	v0n0.nic.equipment.
 equipment.		172800	IN	NS	v0n1.nic.equipment.
@@ -6218,6 +6222,7 @@ firestone.		172800	IN	NS	b.gmoregistry.net.
 firestone.		172800	IN	NS	k.gmoregistry.net.
 firestone.		172800	IN	NS	l.gmoregistry.net.
 firestone.		86400	IN	DS	9944 8 2 4FFB2B67BAD9D7C6D0DEF9EC1DC4AC201EF4137364729662E19F329C10801634
+firestone.		86400	IN	DS	27659 8 2 F4D310A9FB50B532D209B7643A46077FCFA39E9EA14D9C58DBEB93B58A8FD065
 firmdale.		172800	IN	NS	ns1.nic.firmdale.
 firmdale.		172800	IN	NS	ns2.nic.firmdale.
 firmdale.		86400	IN	DS	46150 8 1 242C19944D9422F066F20D3686225C2370D150D0
@@ -6728,6 +6733,7 @@ fujitsu.		172800	IN	NS	a.gmoregistry.net.
 fujitsu.		172800	IN	NS	b.gmoregistry.net.
 fujitsu.		172800	IN	NS	k.gmoregistry.net.
 fujitsu.		172800	IN	NS	l.gmoregistry.net.
+fujitsu.		86400	IN	DS	6851 8 2 24FD1EF928454C40AFE728E1EC36AD9518190B6C40F5CC5A4E99B3FD458F3C52
 fujitsu.		86400	IN	DS	38612 8 2 B04465DAFDF63B8C89EF0BAEFD4C6E602C6AC778794F8F196941169BA669DB4B
 fun.			172800	IN	NS	ns01.trs-dns.com.
 fun.			172800	IN	NS	ns01.trs-dns.net.
@@ -7059,9 +7065,9 @@ y.nic.george.		172800	IN	A	156.154.173.82
 y.nic.george.		172800	IN	AAAA	2610:a1:1075:0:0:0:1:82
 z.nic.george.		172800	IN	A	156.154.174.82
 z.nic.george.		172800	IN	AAAA	2610:a1:1076:0:0:0:1:82
-gf.			172800	IN	NS	ns1-fr.mediaserv.net.
-gf.			172800	IN	NS	ns1-gp.mediaserv.net.
-gf.			172800	IN	NS	ns1-mq.mediaserv.net.
+gf.			172800	IN	NS	d.nic.fr.
+gf.			172800	IN	NS	f.ext.nic.fr.
+gf.			172800	IN	NS	g.ext.nic.fr.
 gg.			172800	IN	NS	c.ci-servers.org.
 gg.			172800	IN	NS	e.ci-servers.net.
 gg.			172800	IN	NS	dns1.nominetdns.uk.
@@ -7855,6 +7861,7 @@ hisamitsu.		172800	IN	NS	b.gmoregistry.net.
 hisamitsu.		172800	IN	NS	k.gmoregistry.net.
 hisamitsu.		172800	IN	NS	l.gmoregistry.net.
 hisamitsu.		86400	IN	DS	30364 8 2 02836F0E9FDB7E3CA5983577CCFED953698BD173D92A2E65650F73F14C39AC8D
+hisamitsu.		86400	IN	DS	54209 8 2 9B52F5DA29DB4437B5C3C9B3E3F7A0AC01FA8E73B857512917AEC743B5A2A858
 hitachi.		172800	IN	NS	a.gmoregistry.net.
 hitachi.		172800	IN	NS	b.gmoregistry.net.
 hitachi.		172800	IN	NS	k.gmoregistry.net.
@@ -8048,6 +8055,7 @@ honda.			172800	IN	NS	a.gmoregistry.net.
 honda.			172800	IN	NS	b.gmoregistry.net.
 honda.			172800	IN	NS	k.gmoregistry.net.
 honda.			172800	IN	NS	l.gmoregistry.net.
+honda.			86400	IN	DS	23140 8 2 A3F0E8FC05314FA0724C8668E43AF842680BBFC5EED1BA23D6EAD4FC21B2F360
 honda.			86400	IN	DS	25744 8 2 4214B1E2FFB881035440B32CB3C90675E1051A23AB5424FC07111EB917643338
 horse.			172800	IN	NS	a.nic.horse.
 horse.			172800	IN	NS	b.nic.horse.
@@ -8293,6 +8301,7 @@ hyundai.		172800	IN	NS	a.gmoregistry.net.
 hyundai.		172800	IN	NS	b.gmoregistry.net.
 hyundai.		172800	IN	NS	k.gmoregistry.net.
 hyundai.		172800	IN	NS	l.gmoregistry.net.
+hyundai.		86400	IN	DS	13940 8 2 F7C1B389D1011102A40BB45E38953C5BED8E31F360DF791F5B629ECE934DC7F7
 hyundai.		86400	IN	DS	48091 8 2 D4178E0BD6EF00A383544DA7D1856CB37034C64A64CF70D1E08D67BB9EE2E3B2
 ibm.			172800	IN	NS	a.nic.ibm.
 ibm.			172800	IN	NS	b.nic.ibm.
@@ -9389,6 +9398,7 @@ kia.			172800	IN	NS	b.gmoregistry.net.
 kia.			172800	IN	NS	k.gmoregistry.net.
 kia.			172800	IN	NS	l.gmoregistry.net.
 kia.			86400	IN	DS	2195 8 2 F0E9A6AAF2B84CDD23A98EC5926F0D9F921351207278B1D02EF8067895466377
+kia.			86400	IN	DS	54049 8 2 79F1D3E8D9F05C0A624D5E98C277D20B11E2A1D36056CC92A8A7D56F04164FBD
 kids.			172800	IN	NS	a0.nic.kids.
 kids.			172800	IN	NS	a2.nic.kids.
 kids.			172800	IN	NS	b0.nic.kids.
@@ -9491,6 +9501,7 @@ komatsu.		172800	IN	NS	b.gmoregistry.net.
 komatsu.		172800	IN	NS	k.gmoregistry.net.
 komatsu.		172800	IN	NS	l.gmoregistry.net.
 komatsu.		86400	IN	DS	11065 8 2 2BAD7D0A51246FEF1F7924DA2D095396B030D518F3E6FB791299B4618EF8B2FC
+komatsu.		86400	IN	DS	58384 8 2 A7B69E9B7E7840C4B3439F0D30637AD080BCCC7E0DF77087C687E1031639DDF1
 kosher.			172800	IN	NS	a0.nic.kosher.
 kosher.			172800	IN	NS	a2.nic.kosher.
 kosher.			172800	IN	NS	b0.nic.kosher.
@@ -9942,6 +9953,7 @@ lexus.			172800	IN	NS	a.gmoregistry.net.
 lexus.			172800	IN	NS	b.gmoregistry.net.
 lexus.			172800	IN	NS	k.gmoregistry.net.
 lexus.			172800	IN	NS	l.gmoregistry.net.
+lexus.			86400	IN	DS	13324 8 2 86C01BEBCC4253E80C11C0FE28A26880586B19910FDEAA891094409B350890F4
 lexus.			86400	IN	DS	59681 8 2 5E836746A8E2E867C1EB27292293F5AF3E849C0B5F2462C86FFA9EE85668348D
 lgbt.			172800	IN	NS	a0.nic.lgbt.
 lgbt.			172800	IN	NS	a2.nic.lgbt.
@@ -11108,6 +11120,7 @@ mitsubishi.		172800	IN	NS	a.gmoregistry.net.
 mitsubishi.		172800	IN	NS	b.gmoregistry.net.
 mitsubishi.		172800	IN	NS	k.gmoregistry.net.
 mitsubishi.		172800	IN	NS	l.gmoregistry.net.
+mitsubishi.		86400	IN	DS	7861 8 2 B35F40A176F9AAA86CF0E54D6DB5FD81B93AD542C25C934877E51D5EE5BCB566
 mitsubishi.		86400	IN	DS	45959 8 2 1E5BC196FD959FBEFB2CBD681475BE0FF1DE7FBD074B2CE338894EC2B011C0DC
 mk.			172800	IN	NS	b.dns.si.
 mk.			172800	IN	NS	mk-e.ns.nic.cz.
@@ -11447,9 +11460,9 @@ ns1.nic.mp.		172800	IN	A	16.162.31.128
 ns2.nic.mp.		172800	IN	A	16.163.54.122
 ns3.nic.mp.		172800	IN	A	75.101.129.89
 ns4.nic.mp.		172800	IN	A	75.101.133.101
-mq.			172800	IN	NS	ns1-fr.mediaserv.net.
-mq.			172800	IN	NS	ns1-gp.mediaserv.net.
-mq.			172800	IN	NS	ns1-mq.mediaserv.net.
+mq.			172800	IN	NS	d.nic.fr.
+mq.			172800	IN	NS	f.ext.nic.fr.
+mq.			172800	IN	NS	g.ext.nic.fr.
 mr.			172800	IN	NS	ns1.nic.mr.
 mr.			172800	IN	NS	ns2.nic.mr.
 mr.			172800	IN	NS	ns3.nic.mr.
@@ -11714,6 +11727,7 @@ nec.			172800	IN	NS	b.gmoregistry.net.
 nec.			172800	IN	NS	k.gmoregistry.net.
 nec.			172800	IN	NS	l.gmoregistry.net.
 nec.			86400	IN	DS	3352 8 2 077C18D635DA43D7201764E89118F552F72428B12763F1BC258A5619B71458E7
+nec.			86400	IN	DS	52742 8 2 37D2AE9A47497B38C4E1110A7B8D1A11EC6D607937ED48FAF88BE9C95658DD36
 net.			172800	IN	NS	a.gtld-servers.net.
 net.			172800	IN	NS	b.gtld-servers.net.
 net.			172800	IN	NS	c.gtld-servers.net.
@@ -11933,9 +11947,6 @@ ns2.liquidtelecom.net.	172800	IN	A	5.11.11.10
 ns2.liquidtelecom.net.	172800	IN	AAAA	2c0f:fe40:0:0:5:11:11:10
 dns.lttnet.net.		172800	IN	A	62.240.36.9
 dns1.lttnet.net.	172800	IN	A	62.68.42.9
-ns1-fr.mediaserv.net.	172800	IN	A	185.56.51.194
-ns1-gp.mediaserv.net.	172800	IN	A	213.188.172.1
-ns1-mq.mediaserv.net.	172800	IN	A	213.16.20.3
 server.nordu.net.	172800	IN	A	193.10.252.19
 server.nordu.net.	172800	IN	AAAA	2001:948:4:2:0:0:0:19
 ns.ntamar.net.		172800	IN	A	117.103.88.33
@@ -13525,6 +13536,7 @@ playstation.		172800	IN	NS	a.gmoregistry.net.
 playstation.		172800	IN	NS	b.gmoregistry.net.
 playstation.		172800	IN	NS	k.gmoregistry.net.
 playstation.		172800	IN	NS	l.gmoregistry.net.
+playstation.		86400	IN	DS	21892 8 2 6934A8E61120FE79A3B3C3E451C20C5B3C998D74D827CCD0651E45D61BA61DE6
 playstation.		86400	IN	DS	32839 8 2 A730646C6D6A5E9AD966881EEA96E688600D163A409AE2BFE3A33BDBC780211A
 plumbing.		172800	IN	NS	v0n0.nic.plumbing.
 plumbing.		172800	IN	NS	v0n1.nic.plumbing.
@@ -14481,6 +14493,7 @@ ricoh.			172800	IN	NS	b.gmoregistry.net.
 ricoh.			172800	IN	NS	k.gmoregistry.net.
 ricoh.			172800	IN	NS	l.gmoregistry.net.
 ricoh.			86400	IN	DS	7006 8 2 60FF4CE45E722BC253D21348E4B285A44C77C60F75BFE704B033685BDDD4F63D
+ricoh.			86400	IN	DS	16144 8 2 B8D8E20FF68F5EC737B7C4F0492341E3D5B1DE8705E25D6885E9563CE4CAD0A5
 ril.			172800	IN	NS	a0.nic.ril.
 ril.			172800	IN	NS	a2.nic.ril.
 ril.			172800	IN	NS	b0.nic.ril.
@@ -15515,6 +15528,7 @@ sharp.			172800	IN	NS	b.gmoregistry.net.
 sharp.			172800	IN	NS	k.gmoregistry.net.
 sharp.			172800	IN	NS	l.gmoregistry.net.
 sharp.			86400	IN	DS	3872 8 2 9FBCF0AFCB45E677CB42680FF35DEFD79F8ACCACAAA47DF92CFD08E73A8AFCB6
+sharp.			86400	IN	DS	26855 8 2 BED5F71B4A938828E16A93D740D58D50C140AA0BBF0E34815644FBF8E6ADE198
 shell.			172800	IN	NS	dns1.nic.shell.
 shell.			172800	IN	NS	dns2.nic.shell.
 shell.			172800	IN	NS	dns3.nic.shell.
@@ -15921,6 +15935,7 @@ softbank.		172800	IN	NS	b.gmoregistry.net.
 softbank.		172800	IN	NS	k.gmoregistry.net.
 softbank.		172800	IN	NS	l.gmoregistry.net.
 softbank.		86400	IN	DS	34384 8 2 7A7CDE44C2C68CE4D0440E7F9F01A1A0358EDE57A9E007AE01FF94CB0506513A
+softbank.		86400	IN	DS	46474 8 2 2B08F686F010323699E1D7281D7C841E300E702AE2FA47BD881E1C4848645E2D
 software.		172800	IN	NS	v0n0.nic.software.
 software.		172800	IN	NS	v0n1.nic.software.
 software.		172800	IN	NS	v0n2.nic.software.
@@ -16010,6 +16025,7 @@ sony.			172800	IN	NS	a.gmoregistry.net.
 sony.			172800	IN	NS	b.gmoregistry.net.
 sony.			172800	IN	NS	k.gmoregistry.net.
 sony.			172800	IN	NS	l.gmoregistry.net.
+sony.			86400	IN	DS	20305 8 2 F89FB0BCF8226BA577B1D54F6BF8169296394FECD6571AF46BE0CA171EF8ADF6
 sony.			86400	IN	DS	31580 8 2 F783850C3C82680A57C926B79098EE5DE999772DCF6745A56FCAB20CE9330DE5
 soy.			172800	IN	NS	ns-tld1.charlestonroadregistry.com.
 soy.			172800	IN	NS	ns-tld2.charlestonroadregistry.com.
@@ -17244,6 +17260,7 @@ toray.			172800	IN	NS	b.gmoregistry.net.
 toray.			172800	IN	NS	k.gmoregistry.net.
 toray.			172800	IN	NS	l.gmoregistry.net.
 toray.			86400	IN	DS	53057 8 2 940A6F87F2D2482FC5541E20E646F38BB0535E7700D3317690BB42030C822D2C
+toray.			86400	IN	DS	56201 8 2 168F742B7C62970234957EDE70875B51F65A954CE56BC2289D4610A1ADB5A44B
 toshiba.		172800	IN	NS	a.gmoregistry.net.
 toshiba.		172800	IN	NS	b.gmoregistry.net.
 toshiba.		172800	IN	NS	k.gmoregistry.net.
@@ -17297,6 +17314,7 @@ toyota.			172800	IN	NS	b.gmoregistry.net.
 toyota.			172800	IN	NS	k.gmoregistry.net.
 toyota.			172800	IN	NS	l.gmoregistry.net.
 toyota.			86400	IN	DS	1172 8 2 D29F5D4BA40BDFED42ADBD4A710003739220B1D361D1A29E8E31F03BB067D738
+toyota.			86400	IN	DS	16759 8 2 5E7DD6C39336DF4DBC56A5024559C138F5A8769C347F66CF9C1230DAC6DAE79E
 toys.			172800	IN	NS	v0n0.nic.toys.
 toys.			172800	IN	NS	v0n1.nic.toys.
 toys.			172800	IN	NS	v0n2.nic.toys.
