@@ -7070,6 +7070,7 @@ z.nic.george.		172800	IN	AAAA	2610:a1:1076:0:0:0:1:82
 gf.			172800	IN	NS	d.nic.fr.
 gf.			172800	IN	NS	f.ext.nic.fr.
 gf.			172800	IN	NS	g.ext.nic.fr.
+gf.			86400	IN	DS	19198 13 2 61E4BA9AEC0937DB0670704F021167185A73085B0E875562CC84C3F8E080BEF3
 gg.			172800	IN	NS	c.ci-servers.org.
 gg.			172800	IN	NS	e.ci-servers.net.
 gg.			172800	IN	NS	dns1.nominetdns.uk.
@@ -11465,6 +11466,7 @@ ns4.nic.mp.		172800	IN	A	75.101.133.101
 mq.			172800	IN	NS	d.nic.fr.
 mq.			172800	IN	NS	f.ext.nic.fr.
 mq.			172800	IN	NS	g.ext.nic.fr.
+mq.			86400	IN	DS	25065 13 2 4A0980CE0F3E3A86A9B39207C499BE588973B7113F15A360E9C34879E3A58540
 mr.			172800	IN	NS	ns1.nic.mr.
 mr.			172800	IN	NS	ns2.nic.mr.
 mr.			172800	IN	NS	ns3.nic.mr.
