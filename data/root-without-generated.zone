@@ -1162,6 +1162,8 @@ v2n0.nic.attorney.	172800	IN	AAAA	2a01:8840:19:0:0:0:0:20
 v2n1.nic.attorney.	172800	IN	A	161.232.11.20
 v2n1.nic.attorney.	172800	IN	AAAA	2a01:8840:f5:0:0:0:0:20
 au.			172800	IN	NS	a.au.
+au.			172800	IN	NS	c.au.
+au.			172800	IN	NS	d.au.
 au.			172800	IN	NS	q.au.
 au.			172800	IN	NS	r.au.
 au.			172800	IN	NS	s.au.
@@ -1169,6 +1171,10 @@ au.			172800	IN	NS	t.au.
 au.			86400	IN	DS	26642 8 2 3240A5DA092C3E1BA935CEDFB5289575911B561768C45B3C0EF58A830379146E
 a.au.			172800	IN	A	58.65.254.1
 a.au.			172800	IN	AAAA	2407:6e00:254:0:0:0:0:1
+c.au.			172800	IN	A	162.159.24.179
+c.au.			172800	IN	AAAA	2400:cb00:2049:1:0:0:a29f:18b3
+d.au.			172800	IN	A	162.159.25.38
+d.au.			172800	IN	AAAA	2400:cb00:2049:1:0:0:a29f:1926
 cctld.alpha.aridns.net.au.	172800	IN	A	37.209.192.6
 cctld.alpha.aridns.net.au.	172800	IN	AAAA	2001:dcd:1:0:0:0:0:6
 gtld.alpha.aridns.net.au.	172800	IN	A	37.209.192.10
